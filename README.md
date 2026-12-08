@@ -12,7 +12,7 @@ Key Objectives
   
   Dataset
 
-* Source:
+* Source:https://catalog.data.gov/dataset/local-area-unemployment-statistics-laus-annual-average?from_hint=eyJzb3J0IjoicG9wdWxhcml0eSJ9
 * Time Period:1990-2025
 * Key Variables:
   * `Region / Country / State`
